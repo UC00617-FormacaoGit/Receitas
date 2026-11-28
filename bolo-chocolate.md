@@ -1,5 +1,6 @@
 O melhor bolo de chocolate do mundo — húmido, intenso e 100% sem lactose.
 
+<<<<<<< HEAD
 **Rende:** 12 fatias · **Preparação:** 20 min · **Forno:** 35-40 min
 
 ## Ingredientes
@@ -43,3 +44,14 @@ O melhor bolo de chocolate do mundo — húmido, intenso e 100% sem lactose.
 - **Conservação:** à temperatura ambiente, coberto, até 3 dias; no frigorífico até 5 dias.
 
 >>>>>>> Stashed changes
+=======
+
+>aqui vamos escrever os ingredientes
+
+100g
+
+>Aqui escrevemos os passos
+
+1. 
+
+>>>>>>> main
