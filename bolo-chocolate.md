@@ -41,9 +41,3 @@
 - **Mais húmido:** substituir 60 g de farinha por 60 g de farinha de amêndoa.
 - **Variação:** juntar raspa de 1 laranja à massa ou 100 g de pepitas de chocolate sem leite.
 - **Conservação:** à temperatura ambiente, coberto, até 3 dias; no frigorífico até 5 dias.
-
-
-## Comentarios Gil 
- nova brunch com os meu comentarios
-
- nova alteração para 1 segundo commit
