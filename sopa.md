@@ -8,7 +8,7 @@ O caldo verde tradicional — cremoso, com batata, couve-galega e chouriço, um 
 
 **Caldo verde**
 
-- 1 couve flor grande
+- 1 couve flor grande (800g)
 - 1 l de água
 - 1 folha de louro
 - 1 cebola média
