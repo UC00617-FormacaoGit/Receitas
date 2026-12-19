@@ -5,6 +5,11 @@
 - Ficheiro: `sopa.md`
 - Caldo verde tradicional — cremoso, com batata, couve-galega e chouriço.
 
+#### Sopa de tomate à alentejana
+- Ficheiro: `sopa de tomate.md`
+- Sopa tradicional alentejana com tomate, pão e ovos.
+- Última alteração: 19-12-2026
+
 ### 🍮 Sobremesas
 #### Pudim de ovos tradicional
 - Ficheiro: `pudim.md`
